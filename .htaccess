@@ -1,0 +1,17 @@
+# Redirect all requests to Node.js server
+# This is useful if Hostinger requires it for routing
+
+# If you're using Apache as a reverse proxy, uncomment these:
+# RewriteEngine On
+# RewriteCond %{REQUEST_FILENAME} !-f
+# RewriteCond %{REQUEST_FILENAME} !-d
+# RewriteRule ^(.*)$ http://localhost:PORT/$1 [P,L]
+
+# For static files (uploads)
+# Allow access to uploads folder
+<Directory "server/uploads">
+    Options -Indexes
+    AllowOverride None
+    Require all granted
+</Directory>
+

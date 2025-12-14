@@ -1,0 +1,340 @@
+.subscription-page {
+  min-height: calc(100vh - 80px);
+  padding: 2rem;
+  background: #ffffff;
+}
+
+.subscription-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.back-button {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  color: #4a5568;
+  padding: 0.75rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.back-button:hover {
+  background: #2563eb;
+  color: white;
+  border-color: transparent;
+  transform: translateX(-3px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+.subscription-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.subscription-header h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  font-family: 'Poppins', 'Inter', sans-serif;
+  color: #1a1a1a;
+  letter-spacing: -1.5px;
+  margin-bottom: 1rem;
+}
+
+.subscription-subtitle {
+  font-size: 1.3rem;
+  color: #4a5568;
+  font-family: 'Inter', sans-serif;
+}
+
+.subscription-content {
+  max-width: 800px;
+  margin: 0 auto 3rem;
+}
+
+.payment-instructions-card,
+.payment-form-card {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.1);
+  border: 1px solid #f0f0f0;
+}
+
+.payment-instructions-card h2,
+.payment-form-card h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  font-family: 'Poppins', 'Inter', sans-serif;
+  color: #1a1a1a;
+  margin-bottom: 2rem;
+  letter-spacing: -0.5px;
+}
+
+.instructions-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.instruction-step {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.instruction-step:first-child .step-number {
+  margin-top: 0;
+}
+
+.step-number {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+  font-family: 'Poppins', 'Inter', sans-serif;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+  margin-top: 0;
+  align-self: flex-start;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-content h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-family: 'Poppins', 'Inter', sans-serif;
+  color: #1a1a1a;
+  margin: 0 0 0.75rem 0;
+  letter-spacing: -0.3px;
+}
+
+.step-content p {
+  color: #4a5568;
+  line-height: 1.7;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.payment-number {
+  background: #eff6ff;
+  border: 2px solid #2563eb;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.payment-number strong {
+  font-size: 1.5rem;
+  color: #2563eb;
+  font-family: 'Inter', sans-serif;
+}
+
+.payment-note-box {
+  background: #fef3c7;
+  border-left: 4px solid #f59e0b;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+}
+
+.payment-note-box p {
+  margin: 0.5rem 0;
+  color: #92400e;
+  font-weight: 600;
+}
+
+.note-text {
+  color: #92400e !important;
+  font-size: 0.95rem !important;
+  font-weight: 500 !important;
+  margin-top: 1rem !important;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.75rem;
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 0.95rem;
+  font-family: 'Inter', sans-serif;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.form-group input:disabled {
+  background: #f7fafc;
+  cursor: not-allowed;
+}
+
+.error-text {
+  display: block;
+  color: #dc2626;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  font-family: 'Inter', sans-serif;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 1rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.25);
+}
+
+.submit-button:hover:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35);
+}
+
+.submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.success-message {
+  text-align: center;
+  padding: 2rem;
+}
+
+.success-message h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: 'Poppins', 'Inter', sans-serif;
+  color: #10b981;
+  margin-bottom: 1rem;
+}
+
+.success-message p {
+  color: #4a5568;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.7;
+  margin-bottom: 0.5rem;
+}
+
+.payment-reminder {
+  background: #eff6ff;
+  border-left: 4px solid #2563eb;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+.payment-reminder h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-family: 'Poppins', 'Inter', sans-serif;
+  color: #1a1a1a;
+  margin-bottom: 1rem;
+}
+
+.payment-reminder ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.payment-reminder ul li {
+  color: #4a5568;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.8;
+  margin-bottom: 0.75rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.payment-reminder ul li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+@media (max-width: 968px) {
+  .subscription-content {
+    grid-template-columns: 1fr;
+  }
+
+  .subscription-header h1 {
+    font-size: 2.25rem;
+  }
+
+  .payment-instructions-card,
+  .payment-form-card {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .subscription-page {
+    padding: 1rem;
+  }
+
+  .subscription-header h1 {
+    font-size: 2rem;
+  }
+
+  .subscription-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .step-number {
+    width: 40px;
+    height: 40px;
+    font-size: 1.25rem;
+  }
+
+  .step-content h3 {
+    font-size: 1.1rem;
+  }
+}
+
